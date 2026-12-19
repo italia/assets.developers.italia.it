@@ -59,7 +59,7 @@ if (gl.startup_calls && window.fetch) {
   });
 }
 if (gl.startup_graphql_calls && window.fetch) {
-  const headers = {"X-CSRF-Token":"JQiE7AyL0PJej5Dnt1sF7_mt4_YlhQlDchnAQLva5E28s4ElfDPWLRYHlQY7IVo-v5M1ltVhekrEEyxsQxhn3Q","x-gitlab-feature-category":"source_code_management"};
+  const headers = {"X-CSRF-Token":"3HJ6wnKmskZIUMtB47Gog_zxf-z43R58CTaXURGC4ZkUFUZCfw4_z4iGkybUFLEjsAl-IWwG0lLUU6sdpx0bkQ","x-gitlab-feature-category":"source_code_management"};
   const url = `https://oros-git.regione.puglia.it/api/graphql`
 
   const opts = {
@@ -97,14 +97,14 @@ if (gl.startup_graphql_calls && window.fetch) {
 <link rel="stylesheet" href="/assets/highlight/themes/white-2a02e7cdb193dcec5b8068ad0a57aee70b1cd0888c8d1dbe8ab5996651334922.css" media="(prefers-color-scheme: light)" />
 <link rel="stylesheet" href="/assets/highlight/themes/dark-7fbedc840cde3d684b77966ee3740cd6cf4ba7c26a807b7c8701223af70f772f.css" media="(prefers-color-scheme: dark)" />
 
-<script src="/assets/webpack/runtime.ea79027a.bundle.js" defer="defer"></script>
+<script src="/assets/webpack/runtime.f4c43640.bundle.js" defer="defer"></script>
 <script src="/assets/webpack/main.02b8bf31.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/tracker.1eb446cb.chunk.js" defer="defer"></script>
 <script>
 //<![CDATA[
 window.snowplowOptions = {"namespace":"gl","hostname":"oros-git.regione.puglia.it:443","postPath":"/-/collect_events","forceSecureTracker":true,"appId":"gitlab_sm"};
 gl = window.gl || {};
-gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"api","correlation_id":"01MA3ZTNSCXCSAHB0RSBRSPTBQ","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":1048,"ultimate_parent_namespace_id":940,"project_id":397,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2026-12-18T08:10:57.066+01:00","organization_id":1}};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"api","correlation_id":"01MA6H77VF6C3VM30XYF45MDE6","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":1048,"ultimate_parent_namespace_id":940,"project_id":397,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2026-12-19T07:53:23.397+01:00","organization_id":1}};
 gl.snowplowPseudonymizedPageUrl = "https://oros-git.regione.puglia.it/namespace1048/project397/-/blob/:repository_path";
 gl.maskedDefaultReferrerUrl = null;
 gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
@@ -136,13 +136,13 @@ gl.onlySendDuoEvents = false;
 <script src="/assets/webpack/32327915.808412d1.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.groups.saved_views.show-pages.groups.work_items-pages.groups.work_items.show-pages.pro-164ac21d.01932e06.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.blob.show.vue3-pages.projects.show-pages.projects.sh-7aa92eaa.aa63f32c.chunk.js" defer="defer"></script>
-<script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.blob.show.vue3-pages.projects.show-pages.projects.sh-d934921b.1c5a3a9c.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.blob.show.vue3-pages.projects.show-pages.projects.sh-d934921b.c3ee7dc0.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.edit-pages.projects.blob.edit.vue3-pages.projects.blob.new-pages.project-d16b70ea.8fc1dfdd.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.blob.show.vue3-pages.projects.show-pages.projects.sh-4ce70f9d.15dca315.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.blob.show.vue3-pages.projects.show-pages.projects.tr-c392bf45.8f6f5c63.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.show-pages.projects.snippets.show-pages.projects.tre-c684fcf6.703bdea7.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.commits.show-pages.projects.show-pages.projects.tree.show.1535a3b3.chunk.js" defer="defer"></script>
-<script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.show-pages.projects.tree.show.efbba67d.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.show-pages.projects.tree.show.5e592db6.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.commits.show-pages.projects.tree.show.cde5e16b.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.tree.show.4a6f4084.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/pages.projects.blob.show.6250285c.chunk.js" defer="defer"></script>
@@ -161,7 +161,7 @@ gl.onlySendDuoEvents = false;
 <meta content="https://oros-git.regione.puglia.it/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg" property="twitter:image">
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="BELp3P1MXm1AqpiHLBC6Q52awugcgtdpgiIg_bl3plOd-ewVjfRYsgginWagauWS26QUiOxmpGA0KMzRQbUlww" />
+<meta name="csrf-token" content="SjL5FimUiWMGXbpdqFVo32LWtRK-1WNBvmMlFe13DQmCVcWWJDwE6saL4jqf8HF_Li603yoOr29jBhlZW-j3AQ" />
 <meta name="csp-nonce" />
 <meta name="action-cable-url" content="/-/cable" />
 <link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
